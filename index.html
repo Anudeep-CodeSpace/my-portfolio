@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandi Anudeep Reddy | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>      
+  <header>
+    <img src="photo.jpg" alt="Bandi Anudeep Reddy" class="profile-img" />
+    <h1>Bandi Anudeep Reddy</h1>
+    <p>Computer Science & Engineering | Cloud-Computing & AI Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button id="darkModeToggle" class="button">Toggle Dark Mode</button>
+    </nav>
+  </header>
+  <script>
+    const toggle = document.getElementById("darkModeToggle");
+    const body = document.body;
+  
+    toggle.addEventListener("click", () => {
+      body.classList.toggle("dark-mode");
+  
+      // Optionally save preference
+      if (body.classList.contains("dark-mode")) {
+        localStorage.setItem("theme", "dark");
+      } else {
+        localStorage.setItem("theme", "light");
+      }
+    });
+  
+    // Load saved preference on page load
+    window.addEventListener("DOMContentLoaded", () => {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark") {
+        body.classList.add("dark-mode");
+      }
+    });
+  </script>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate CSE student with hands-on experience in software engineering,
+      AI/ML, cloud computing and full-stack development. I enjoy building scalable applications
+      and solving real-world problems through tech.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Languages:</strong> Python, Java, C, SQL</li>
+      <li><strong>Frameworks:</strong> React.js</li>
+      <li><strong>Tools:</strong> Git, WebSockets, SQLite</li>
+      <li><strong>Domains:</strong> AI & Machine Learning, Cloud & Self Hosting, Web Development</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong>ML-Based Class Attendance</strong><br />
+        InsightFace(MobileFaceNet) + PostgreSQL +  Qdrant based application for facial recognition-based attendance.
+      </li>
+      <li>
+        <strong>Educhain-based MCP Server</strong><br />
+        An MCP server that generates MCQs, lesson plans and flashcards on a given topic that works through Edu-chain.
+      </li>
+      <li>
+        <strong>LAN-Based Examination System</strong><br />
+        Secure exam system using Java + WebSockets. Supports encrypted data,
+        live monitoring, and multi-format questions.
+      </li>
+      <li>
+        <strong>Seafile Cloud Storage System</strong><br />
+        Self-hosted solution for encrypted file sync and secure data backup.
+      </li>
+    </ul>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>HackerRank: Problem Solving, Python, Java</li>
+      <li>IBM SkillsBuild: AI Fundamentals</li>
+      <li>NPTEL: C Programming, Java, DSA using Python</li>
+      <li>Workshop: Python & SQL (Four Steps Training Solutions)</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <strong>Sri Venkateswara College of Engineering, Tirupati</strong><br />
+        BTech in Computer Science and Engineering | CGPA: 9.78/10<br />
+        Nov 2022 – May 2026 (Expected)
+      </li>
+      <li>
+        <strong>IIT Madras</strong><br />
+        Dual Degree in Civil Engineering (Discontinued) | 2018 – 2022
+      </li>
+      <li>
+        <strong>Sri Chaithanya Junior College, Tirupati</strong><br />
+        Intermediate (2017 – 2018) | Percentage: 98.1%
+      </li>
+      <li>
+        <strong>Little Angels High School, Tirupati</strong><br />
+        SSC (2016) | GPA: 10/10
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:anudeepreddybandi@gmail.com">anudeepreddybandi@gmail.com</a></p>
+    <p>Phone: <a href="tel:+919949971060">9949971060</a></p>
+    <p>GitHub: <a href="https://github.com/Anudeep-CodeSpace">Anudeep-CodeSpace</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/anudeep-reddy-bandi-0a6864303">anudeep-reddy-bandi</a></p>
+    <p><a style="text-decoration: none;color: white;" href="resume.pdf" class="button" download>Download Resume (PDF)</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Bandi Anudeep Reddy. All rights reserved.</p>
+  </footer>
+  <button id="scrollToTopBtn" class="button">↑ Scroll to Top</button>
+  <script>
+    // Get the button
+    const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+  
+    // Show the button when scrolled down
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        scrollToTopBtn.classList.add("show");
+      } else {
+        scrollToTopBtn.classList.remove("show");
+      }
+    });
+  
+    // Scroll to top when clicked
+    scrollToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>  
+</body>
+</html>

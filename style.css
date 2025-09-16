@@ -1,0 +1,227 @@
+/* Reset & global settings */
+html {
+    scroll-behavior: smooth;
+  }
+/* Reset & global settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  /* Profile image */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    padding: 5px;
+    border-radius: 50%;  /* Circular shape */
+    object-fit: cover;  /* Ensures image maintains aspect ratio */
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+    border: 5px solid #1a73e8;  /* Blue border around the image */
+  }
+  
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    padding: 0 1rem;
+    scroll-behavior: smooth; /* smooth scrolling */
+  }
+  
+  /* Header */
+  header {
+    background: linear-gradient(135deg, #1a237e, #283593);
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-bottom: 4px solid #007bff;
+    border-radius: 0 0 12px 12px;
+  }
+  
+  header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  header p {
+    font-size: 1.2rem;
+    color: #c5cae9;
+    margin-bottom: 1rem;
+  }
+  
+  header nav {
+    margin-top: 1rem;
+  }
+  
+  header nav a {
+    color: #ffffff;
+    margin: 0 0.7rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  header nav a:hover {
+    color: #d83728;
+  }
+  
+  /* Sections */
+  section {
+    max-width: 960px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+  }
+  
+  section:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  }
+  
+  section h2 {
+    color: #1a237e;
+    font-size: 1.8rem;
+    border-left: 5px solid #007bff;
+    padding-left: 0.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  ul {
+    list-style: none;
+  }
+  
+  li {
+    margin: 0.6rem 0;
+  }
+  
+  /* Buttons (download link, toggle, scroll-top) */
+  a.button,
+  button {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    margin-top: 1rem;
+    background: #007bff;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  a.button:hover,
+  button:hover {
+    background: #0056b3;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+  }
+  
+  /* Contact links */
+  #contact a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  #contact a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Scroll-to-top button */
+  #scrollToTopBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+  }
+  
+  #scrollToTopBtn.show {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1.2rem;
+    background-color: #283593;
+    color: #e8eaf6;
+    font-size: 0.95rem;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 3rem;
+  }
+  
+  /* Dark mode styles */
+  body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+  
+  body.dark-mode header {
+    background: linear-gradient(135deg, #121212, #1e1e1e);
+    border-bottom-color: #007bff;
+  }
+  
+  body.dark-mode header p {
+    color: #b0b0b0;
+  }
+  
+  body.dark-mode header nav a {
+    color: #007bff;
+  }
+  body.dark-mode header nav a:hover {
+    color: white;
+  }
+  
+  body.dark-mode section {
+    background-color: #1e1e1e;
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
+  }
+  
+  body.dark-mode section h2 {
+    color: #fff;
+  }
+  
+  body.dark-mode a.button,
+  body.dark-mode button {
+    background-color: #007bff;
+    color: #ffffff;
+  }
+  
+  body.dark-mode a.button:hover,
+  body.dark-mode button:hover {
+    background-color: #0056b3;
+    box-shadow: 0 6px 16px rgba(255, 255, 255, 0.2);
+  }
+  
+  body.dark-mode footer {
+    background-color: #1a1a1a;
+    color: #bbb;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    header h1 {
+      font-size: 2rem;
+    }
+  
+    header nav {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+  
+    section {
+      padding: 1rem;
+    }
+  }  
